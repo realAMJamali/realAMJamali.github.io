@@ -1,2 +1,2 @@
-# realAmirMahdiJamali.github.io
+# realAMJamali.github.io
 Amir Mahdi Jamali Official Blog.
